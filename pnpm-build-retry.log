@@ -1,0 +1,177 @@
+
+> aki-desk@0.8.1 build C:\Users\yzhak\Desktop\desk\Monit
+> vue-cli-service electron:build "--" "--win" "7z"
+
+ INFO  Bundling render process:
+All browser targets in the browserslist configuration have supported ES module.
+Therefore we don't build two separate bundles for differential loading.
+
+
+-  Building for production...
+ WARNING  Compiled with 4 warnings22:53:58
+
+ warning  in ./app/themes/base.scss
+
+Module Warning (from ./node_modules/.pnpm/sass-loader@13.3.3_sass@1.92.1_webpack@5.101.3/node_modules/sass-loader/dist/cjs.js):
+Deprecation The legacy JS API is deprecated and will be removed in Dart Sass 2.0.0.
+
+More info: https://sass-lang.com/d/legacy-js-api
+
+ warning  in ./app/themes/base.scss
+
+Module Warning (from ./node_modules/.pnpm/sass-loader@13.3.3_sass@1.92.1_webpack@5.101.3/node_modules/sass-loader/dist/cjs.js):
+Deprecation Warning on line 73, column 10 of file:///C:/Users/yzhak/Desktop/desk/Monit/app/themes/base.scss:73:10:
+Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+73 |   @import 'dark.scss';
+
+
+app\themes\base.scss 74:11  root stylesheet
+
+
+ warning  in ./app/themes/base.scss
+
+Module Warning (from ./node_modules/.pnpm/sass-loader@13.3.3_sass@1.92.1_webpack@5.101.3/node_modules/sass-loader/dist/cjs.js):
+Deprecation Warning on line 77, column 10 of file:///C:/Users/yzhak/Desktop/desk/Monit/app/themes/base.scss:77:10:
+Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+77 |   @import 'light.scss';
+
+
+app\themes\base.scss 78:11  root stylesheet
+
+
+ warning  in ./app/themes/base.scss
+
+Module Warning (from ./node_modules/.pnpm/sass-loader@13.3.3_sass@1.92.1_webpack@5.101.3/node_modules/sass-loader/dist/cjs.js):
+Deprecation Warning on line 81, column 10 of file:///C:/Users/yzhak/Desktop/desk/Monit/app/themes/base.scss:81:10:
+Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+81 |   @import 'punk.scss';
+
+
+app\themes\base.scss 82:11  root stylesheet
+
+
+  File                                      Size             Gzipped
+
+  release\bundled\js\chunk-vendors.8706b    321.49 KiB       109.84 KiB
+  ef8.js
+  release\bundled\js\666.afe99511.js        97.84 KiB        32.66 KiB
+  release\bundled\js\847.93cb0770.js        92.41 KiB        32.00 KiB
+  release\bundled\js\763.b28acd33.js        48.44 KiB        16.42 KiB
+  release\bundled\js\329.672faeb2.js        39.71 KiB        15.41 KiB
+  release\bundled\js\237.879f5654.js        16.04 KiB        5.79 KiB
+  release\bundled\js\289.55c4994e.js        13.86 KiB        4.49 KiB
+  release\bundled\js\app.b5dafc98.js        11.12 KiB        4.51 KiB
+  release\bundled\js\209.dc2245d1.js        9.24 KiB         3.19 KiB
+  release\bundled\js\139.30733cd3.js        7.05 KiB         2.52 KiB
+  release\bundled\js\750.785833dd.js        6.83 KiB         2.47 KiB
+  release\bundled\js\381.f7a42fcc.js        5.68 KiB         1.95 KiB
+  release\bundled\js\37.2c99a2ca.js         5.55 KiB         1.91 KiB
+  release\bundled\js\961.eb7f8447.js        5.33 KiB         2.13 KiB
+  release\bundled\js\972.51d7da6e.js        5.03 KiB         1.96 KiB
+  release\bundled\js\970.fd022a7e.js        4.94 KiB         1.91 KiB
+  release\bundled\js\55.e9e37780.js         4.94 KiB         1.91 KiB
+  release\bundled\js\796.842b8aa7.js        4.92 KiB         1.90 KiB
+  release\bundled\js\433.4a62301a.js        4.69 KiB         1.64 KiB
+  release\bundled\js\768.281dc250.js        3.01 KiB         1.34 KiB
+  release\bundled\js\650.47b55cd2.js        2.07 KiB         1.12 KiB
+  release\bundled\js\851.88b3414e.js        1.30 KiB         0.78 KiB
+  release\bundled\js\574.510dce14.js        1.25 KiB         0.64 KiB
+  release\bundled\js\469.38d06d58.js        1.19 KiB         0.56 KiB
+  release\bundled\js\249.571fd437.js        1.06 KiB         0.68 KiB
+  release\bundled\js\942.204093ab.js        0.76 KiB         0.49 KiB
+  release\bundled\js\653.b2bc4f4f.js        0.68 KiB         0.44 KiB
+  release\bundled\js\586.10921f91.js        0.65 KiB         0.44 KiB
+  release\bundled\js\694.720593fe.js        0.63 KiB         0.43 KiB
+  release\bundled\js\231.6fb78f21.js        0.60 KiB         0.45 KiB
+  release\bundled\js\161.334a1126.js        0.56 KiB         0.40 KiB
+  release\bundled\js\35.7f673a3a.js         0.47 KiB         0.36 KiB
+  release\bundled\css\app.8c86feff.css      29.79 KiB        5.40 KiB
+  release\bundled\css\433.ed94ce37.css      3.92 KiB         0.89 KiB
+  release\bundled\css\139.cab7dfc4.css      0.10 KiB         0.10 KiB
+  release\bundled\css\209.cab7dfc4.css      0.10 KiB         0.10 KiB
+  release\bundled\css\237.cab7dfc4.css      0.10 KiB         0.10 KiB
+  release\bundled\css\289.cab7dfc4.css      0.10 KiB         0.10 KiB
+  release\bundled\css\55.cab7dfc4.css       0.10 KiB         0.10 KiB
+  release\bundled\css\650.cab7dfc4.css      0.10 KiB         0.10 KiB
+  release\bundled\css\750.cab7dfc4.css      0.10 KiB         0.10 KiB
+  release\bundled\css\796.cab7dfc4.css      0.10 KiB         0.10 KiB
+  release\bundled\css\847.cab7dfc4.css      0.10 KiB         0.10 KiB
+  release\bundled\css\961.cab7dfc4.css      0.10 KiB         0.10 KiB
+  release\bundled\css\970.cab7dfc4.css      0.10 KiB         0.10 KiB
+  release\bundled\css\972.cab7dfc4.css      0.10 KiB         0.10 KiB
+
+  Images and other types of assets omitted.
+  Build at: 2025-09-08T14:53:58.085Z - Hash: 764aa54277070507 - Time: 5969ms
+
+ DONE  Build complete. The release\bundled directory is ready to be deployed.
+ INFO  Check out deployment instructions at https://cli.vuejs.org/guide/deployment.html
+       
+✔  Building for production...
+-  Bundling main process...
+ DONE  Compiled successfully in 3672ms22:54:01
+
+  File                        Size                    Gzipped
+
+  release\bundled\index.js    1000.89 KiB             318.29 KiB
+  release\bundled\737.js      4.20 KiB                1.78 KiB
+
+  Images and other types of assets omitted.
+  Build at: 2025-09-08T14:54:01.795Z - Hash: 090c36e89a1efd7a16da - Time: 3672ms
+
+ INFO  Building app with electron-builder:
+  • electron-builder  version=22.14.13 os=10.0.26100
+  • packaging       platform=win32 arch=x64 electron=38.0.0 appOutDir=release\win-unpacked
+  • Cannot detect repository by .git/config. Please specify "repository" in the package.json (https://docs.npmjs.com/files/package.json#repository).
+Please see https://electron.build/configuration/publish
+  • building        target=7z arch=x64 file=release\aki-desk-0.8.1-win-x64.7z
+  • building        target=nsis file=release\aki-desk-0.8.1-win-x64.exe archs=x64 oneClick=true perMachine=false
+  ⨯ Get "https://github.com/electron-userland/electron-builder-binaries/releases/download/nsis-resources-3.4.1/nsis-resources-3.4.1.7z": read tcp 10.129.142.178:10364->140.82.116.3:443: wsarecv: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.
+github.com/develar/app-builder/pkg/download.(*Downloader).follow.func1
+	/Volumes/data/Documents/app-builder/pkg/download/downloader.go:206
+github.com/develar/app-builder/pkg/download.(*Downloader).follow
+	/Volumes/data/Documents/app-builder/pkg/download/downloader.go:234
+github.com/develar/app-builder/pkg/download.(*Downloader).DownloadNoRetry
+	/Volumes/data/Documents/app-builder/pkg/download/downloader.go:128
+github.com/develar/app-builder/pkg/download.(*Downloader).Download
+	/Volumes/data/Documents/app-builder/pkg/download/downloader.go:112
+github.com/develar/app-builder/pkg/download.DownloadArtifact
+	/Volumes/data/Documents/app-builder/pkg/download/artifactDownloader.go:107
+github.com/develar/app-builder/pkg/download.ConfigureArtifactCommand.func1
+	/Volumes/data/Documents/app-builder/pkg/download/artifactDownloader.go:27
+github.com/alecthomas/kingpin.(*actionMixin).applyActions
+	/Volumes/data/go/pkg/mod/github.com/alecthomas/kingpin@v2.2.6+incompatible/actions.go:28
+github.com/alecthomas/kingpin.(*Application).applyActions
+	/Volumes/data/go/pkg/mod/github.com/alecthomas/kingpin@v2.2.6+incompatible/app.go:557
+github.com/alecthomas/kingpin.(*Application).execute
+	/Volumes/data/go/pkg/mod/github.com/alecthomas/kingpin@v2.2.6+incompatible/app.go:390
+github.com/alecthomas/kingpin.(*Application).Parse
+	/Volumes/data/go/pkg/mod/github.com/alecthomas/kingpin@v2.2.6+incompatible/app.go:222
+main.main
+	/Volumes/data/Documents/app-builder/main.go:90
+runtime.main
+	/usr/local/Cellar/go/1.16.5/libexec/src/runtime/proc.go:225
+runtime.goexit
+	/usr/local/Cellar/go/1.16.5/libexec/src/runtime/asm_amd64.s:1371  
+  • Cannot detect repository by .git/config. Please specify "repository" in the package.json (https://docs.npmjs.com/files/package.json#repository).
+Please see https://electron.build/configuration/publish
+ExecError: C:\Users\yzhak\Desktop\desk\Monit\node_modules\.pnpm\app-builder-bin@3.7.1\node_modules\app-builder-bin\win\x64\app-builder.exe exited with code ERR_ELECTRON_BUILDER_CANNOT_EXECUTE
+    at ChildProcess.<anonymous> (C:\Users\yzhak\Desktop\desk\Monit\node_modules\.pnpm\builder-util@22.14.13\node_modules\builder-util\src\util.ts:250:14)
+    at Object.onceWrapper (node:events:632:26)
+    at ChildProcess.emit (node:events:517:28)
+    at ChildProcess.cp.emit (C:\Users\yzhak\Desktop\desk\Monit\node_modules\.pnpm\cross-spawn@7.0.6\node_modules\cross-spawn\lib\enoent.js:34:29)
+    at maybeClose (node:internal/child_process:1098:16)
+    at Process.ChildProcess._handle.onexit (node:internal/child_process:303:5) {
+  exitCode: 1,
+  alreadyLogged: false,
+  code: 'ERR_ELECTRON_BUILDER_CANNOT_EXECUTE'
+}
+ ELIFECYCLE  Command failed with exit code 1.
